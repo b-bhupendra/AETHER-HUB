@@ -1,0 +1,20 @@
+# Dependencies
+frontend/node_modules/
+vendor/
+
+# Build outputs
+frontend/dist/
+wailsjs/
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
+.env
+.env.local
+
+# IDE
+.vscode/
+.idea/
+.vs/
